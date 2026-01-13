@@ -1,0 +1,5 @@
+registration_key=<activation_key>
+org=1
+distrotree=<distribution_name>
+redhat_management_server=<multi-linux-manager-domain>
+
